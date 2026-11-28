@@ -40,6 +40,8 @@ For a route involving Proxima's hook shot, first establish whether you need her 
 
 For projectile pressure, Smert's stance is a specific option worth checking. Begin with a single enemy on level ground so you can see whether the attack is destroyed. A projectile rule does not imply protection against a beam, ground effect, explosion or grab. If your actual problem is an enemy closing into melee, select for that exchange instead of assuming that a projectile defence answers every attack.
 
+For the November hotfix changes, use the [Smert Fight Stance and kick tests](/smert-fight-stance-slayer-punch/) to check Slayer Punch in stance and the first kick after sheep form.
+
 For Genessa, the Week 1 notes name Doubles and an Intangible upgrade associated with grab attacks. That is a reason to inspect the purchased upgrade and practise its timing. It is not a promise that an unupgraded Genessa automatically survives every grab. Separate ordinary dash behaviour from a corrupted dash, and separate both from the particular upgrade described in the note.
 
 For Eredrim, test Shoulder Bash against the specific opening you want to punish. Its existence is documented; a universal stagger threshold is not supplied by that patch. Compare a successful approach with one ordinary attack using the same weapon. If the bash leaves you exposed to a follow-up, shorten the sequence before investing further.
