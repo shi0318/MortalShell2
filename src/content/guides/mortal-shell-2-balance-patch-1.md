@@ -53,6 +53,8 @@ The official note says Shell map locations now cost **Gloom**. It also says that
 
 Enemy gold drops were increased, and the patch calls out **Mammon** specifically: enemies there now drop double the gold. This changes the economy pressure described by early launch discussions, but it does not by itself establish the best farming route or a fixed gold-per-enemy table.
 
+For the later dungeon-specific fix, see [West Wing Library Legendary Gold pickups](/west-wing-library-legendary-gold/).
+
 ### Tarforge smelting
 
 Smelting a weapon at the **Tarforge** now costs **75% less Gloom**. If you were delaying a weapon experiment because of the old cost, this is the most immediately useful change to test. It is still safer to compare weapons on the current build instead of assuming a patch note makes one weapon universally best.
