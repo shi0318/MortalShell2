@@ -7,21 +7,27 @@ cover: "/images/mortalshell2-official-keyart-3.webp"
 status: "official"
 preRelease: false
 order: 4
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-14"
 sources:
   - status: official
     sourceUrl: "https://steamcommunity.com/app/2584270/announcements/"
     sourceDate: "2026-11-16"
     gameVersion: "Mortal Shell II hotfix 1.000.017"
     lastChecked: "2026-12-13"
-    note: "November 16 hotfix: Fusillade Stone Resolve requirement removed and Lazlo's Triarch Repeater aiming fix; used here only as the current build boundary for retesting a Shell choice."
+    note: "November 16 hotfix: Fusillade Stone Resolve requirement removed and Lazlo's Triarch Repeater aiming fix; retained here as dated history for specific interactions."
+  - status: official
+    sourceUrl: "https://steamcozy.com/news/1851095567592453.html"
+    sourceDate: "2026-12-08"
+    gameVersion: "Hotfix 3 / PS5 1.000.018"
+    lastChecked: "2026-12-14"
+    note: "Mirror of the December 8, 2026 Hotfix 3 notes; establishes the current build boundary for retesting a Shell choice."
 ---
 
 ![Mortal Shell II official gameplay scene](/images/mortalshell2-official-keyart-3.webp)
 
 Mortal Shell II has eight playable Shells. Choose between the Shells you have unlocked by the ability you need and the attack sequence you can control. An achievement's global percentage does not establish acquisition order, damage, durability or difficulty. There is no reliable recommendation to be made by sorting those percentages into a tier list.
 
-This page answers one question: **which Shell should you use for the obstacle in front of you on the build you have installed, and how do you retest that choice after a patch?** The most recent hotfix in the tracked official record is **1.000.017 on November 16, 2026**, and no December shell or balance patch was found in the official index checked on December 13, 2026. Patch history matters here because several Shell-related fixes changed whether an old build routine still works; the [Tarstone reset guide](/rotten-autumn-tarstone-build-reset/) covers the November 16 Fusillade and Lazlo aiming changes in detail, while this page keeps the Shell-choice decision itself current.
+This page answers one question: **which Shell should you use for the obstacle in front of you on the build you have installed, and how do you retest that choice after a patch?** The most recent hotfix in the tracked official record is now **Hotfix 3 on December 8, 2026 (PS5 1.000.018, notes dated December 9)**; a December 13 check that reported no December patch was wrong and has been corrected. Patch history matters here because several Shell-related fixes changed whether an old build routine still works; the [Hotfix 3 backup and retest guide](/mortal-shell-2-hotfix-3-save-and-retest/) covers the current build, and the [Tarstone reset guide](/rotten-autumn-tarstone-build-reset/) records the November 16 Fusillade and Lazlo aiming changes in detail, while this page keeps the Shell-choice decision itself current.
 
 The practical reason to experiment is the post-launch economy. The Week 1 Update made Glimpses and Tarcores renewable and introduced Mether's Severance for Shell respecs. That permits a change of direction during a playthrough, although it does not make every purchase free or remove the need to find and pay for an item.
 
@@ -56,7 +62,7 @@ For Eredrim, test Shoulder Bash against the specific opening you want to punish.
 
 ## A decision table for the current build
 
-The prose above explains why each named mechanic is a tool rather than a ranking. This table turns the same evidence into a choice you can make before spending Glimpses, and states what to recheck on the November 16 build. It does not add new mechanics: every row points back to a documented change or test already linked on this site.
+The prose above explains why each named mechanic is a tool rather than a ranking. This table turns the same evidence into a choice you can make before spending Glimpses, and states what to recheck on the installed build after Hotfix 3 (1.000.018). It does not add new mechanics: every row points back to a documented change or test already linked on this site.
 
 | The obstacle in front of you | Shell or mechanic the notes name | What to verify on your installed build | Where the detailed check lives |
 | --- | --- | --- | --- |
@@ -68,7 +74,7 @@ The prose above explains why each named mechanic is a tool rather than a ranking
 | A build that assumed Lazlo's protection persisted after a Shell switch | Lazlo's armor protection (changed by the October 30 hotfix) | That the protection no longer survives switching Shells or repeated stacking | [Rotten Autumn Hotfix 1 guide](/mortal-shell-2-rotten-autumn-hotfix-1-guide/) |
 | A setup built around a full Resolve bar | Fusillade Stone (reworked November 16) | Whether activation now works below a full Resolve bar with your usual approach | [Tarstone reset guide](/rotten-autumn-tarstone-build-reset/) |
 
-Two boundaries keep this table honest. First, a patch can name one Shell more often because that Shell needed more fixes; the number of fix entries does not rank damage, durability or difficulty. Second, the table is keyed to the build published on November 16, 2026. Confirm your installed update before copying a video or an older build's opening. Where a row and a linked guide disagree about a specific behavior, the guide's dated version boundary wins over memory.
+Two boundaries keep this table honest. First, a patch can name one Shell more often because that Shell needed more fixes; the number of fix entries does not rank damage, durability or difficulty. Second, the table is keyed to the documented fixes through Hotfix 3 (December 8, 2026, PS5 1.000.018), with November 16 entries retained as dated history. Confirm your installed update before copying a video or an older build's opening. Where a row and a linked guide disagree about a specific behavior, the guide's dated version boundary wins over memory.
 
 ## Unlocking a Shell and buying location information
 
@@ -113,4 +119,4 @@ If a Shell that used to solve an obstacle no longer does, work in this order. Ea
 
 What still works on the current build: choosing a Shell by the ability needed for a concrete obstacle, comparing one variable at a time, reading the purchased upgrade rather than assuming it is active, treating achievement percentages as possession data rather than a tier list, and using Mether's Severance for a deliberate respec rather than repeated resets. These routines are independent of any single patch.
 
-What changed is the version boundary around a few specific interactions. The October 30 hotfix stopped Lazlo's armor protection from persisting after a Shell switch and fixed Proxima's melee weapon after her ability or a traversal gate. The November 16 hotfix reworked Fusillade Stone's Resolve requirement and fixed Lazlo's Triarch Repeater aiming, and the November notes describe the Laughing Flayer's protection during its final-phase transition. Each of those changed a reason a build might have been chosen; none of them published a new Shell tier list or a complete set of ability numbers. That is why the decision table above points to dated build checks, and why this page ends with an ordered retest rather than a fixed ranking of the eight Shells.
+What changed is the version boundary around a few specific interactions. The October 30 hotfix stopped Lazlo's armor protection from persisting after a Shell switch and fixed Proxima's melee weapon after her ability or a traversal gate. The November 16 hotfix reworked Fusillade Stone's Resolve requirement and fixed Lazlo's Triarch Repeater aiming, and the November notes describe the Laughing Flayer's protection during its final-phase transition. The December 8 Hotfix 3 then moved the version boundary again, with named fixes to Gragu's Devourer, weapon switching during Smert's Last Vow, Tiel's shadows and several boss and enemy behaviours; its backup and retest order lives in the [Hotfix 3 guide](/mortal-shell-2-hotfix-3-save-and-retest/). Each of those changed a reason a build might have been chosen; none of them published a new Shell tier list or a complete set of ability numbers. That is why the decision table above points to dated build checks, and why this page ends with an ordered retest rather than a fixed ranking of the eight Shells.
